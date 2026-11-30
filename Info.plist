@@ -7,7 +7,7 @@
   <key>CFBundleExecutable</key>
   <string>AcDwc3Xhci</string>
   <key>CFBundleIdentifier</key>
-  <string>com.a64core.driver.AcDwc3Xhci</string>
+  <string>org.a64core.driver.AcDwc3Xhci</string>
   <key>CFBundleInfoDictionaryVersion</key>
   <string>6.0</string>
   <key>CFBundleName</key>
@@ -23,13 +23,13 @@
     <key>AcDwc3Xhci</key>
     <dict>
       <key>CFBundleIdentifier</key>
-      <string>com.a64core.driver.AcDwc3Xhci</string>
+      <string>org.a64core.driver.AcDwc3Xhci</string>
       <key>IOClass</key>
       <string>AcDwc3Xhci</string>
       <key>IONameMatch</key>
       <string>a64core,dwc3-xhci</string>
       <key>IOPersonalityPublisher</key>
-      <string>com.a64core.driver.AcDwc3Xhci</string>
+      <string>org.a64core.driver.AcDwc3Xhci</string>
       <key>IOProviderClass</key>
       <string>AppleARMIODevice</string>
     </dict>
